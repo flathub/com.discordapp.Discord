@@ -145,8 +145,8 @@ modules:
       - type: archive
         dest-filename: discord.tar.gz
         strip-components: 0
-        url: https://dl.discordapp.net/apps/linux/1.0.172/discord-1.0.172.tar.gz
-        sha256: e789b06e66d46fff60157a780f696cf3335fb08729fba78c3357506cd36889c8
+        url: https://dl.discordapp.net/apps/linux/1.0.173/discord-1.0.173.tar.gz
+        sha256: 267006b399b8dd7df8fbe97e2932ff839d0dd38371d161d0b1ee8d5b95b89d2f
         x-checker-data:
           is-main-source: true
           type: json
@@ -157,8 +157,8 @@ modules:
       - type: file
         dest-filename: discord.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/full.distro
-        sha256: 62596a2513800ecf2c8a94aae37c323489d4f9e4ac7c9807e2a103616b3881d6
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/full.distro
+        sha256: 8f6bd101bc830e277f496ef2d0f5411d16b93da4fb7b9db4645f183d0a2da6af
         x-checker-data:
           type: json
           url: 
@@ -168,8 +168,8 @@ modules:
       - type: file
         dest-filename: discord_desktop_core_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_desktop_core/1/full.distro
-        sha256: 8c1abad2cb01acdb8ef5b3018a8334d2e72869040368742d7bde9780729ec684
+          https://dl.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_desktop_core/1/full.distro
+        sha256: d782f585bcd431f846c5da38c6641d2be4c93a995bc02705e31af18d809c5791
         x-checker-data:
           type: json
           url: 
@@ -180,8 +180,8 @@ modules:
       - type: file
         dest-filename: discord_erlpack_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_erlpack/1/full.distro
-        sha256: 02ed0755b5e3b34448e5bf5efe349e38d1909479a5c2f8259d24b44a773099b3
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_erlpack/1/full.distro
+        sha256: f19fd30e91d31f896c016f7f1550c20e75821335816571912546a6e0221e9367
         x-checker-data:
           type: json
           url: 
@@ -192,8 +192,8 @@ modules:
       - type: file
         dest-filename: discord_game_utils_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_game_utils/1/full.distro
-        sha256: c0f24a5694852ec0506c6d21f49b5fba1bc2bd9b02c3820b7a0c56668f44ab30
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_game_utils/1/full.distro
+        sha256: 7c13a849b5ae50270e9f614028213ec3e9eafb8cd3acc885c3b8577dffc2963d
         x-checker-data:
           type: json
           url: 
@@ -204,8 +204,8 @@ modules:
       - type: file
         dest-filename: discord_krisp_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_krisp/1/full.distro
-        sha256: 2b8fa4f79a78a308f69005f30f91e3b9d4a7c52063e83b4108f17257085ebc29
+          https://dl.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_krisp/1/full.distro
+        sha256: d0af6d0fe07fd9c70fe5ec57dab1b1f01df134880df8f382fe79c3ac7510508a
         x-checker-data:
           type: json
           url: 
@@ -216,8 +216,8 @@ modules:
       - type: file
         dest-filename: discord_rpc_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_rpc/1/full.distro
-        sha256: f79f4dd5e9a65e11c3eed94bec4681238025da0ee08889fb7804692f6e2fc091
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_rpc/1/full.distro
+        sha256: 71ef5e79dfb20c4515ed2e162fd8d6d83c4403b5f7015c749ccf51fc1b61ac5c
         x-checker-data:
           type: json
           url: 
@@ -228,8 +228,8 @@ modules:
       - type: file
         dest-filename: discord_spellcheck_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_spellcheck/1/full.distro
-        sha256: 1d526a6f75421561bedbbbc8c4fd18f587b3d450e0a202ebd9472bc916e03990
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_spellcheck/1/full.distro
+        sha256: e180ccfb042eb7f441321921c5dc66b278a7409456de57e90ff8edd48d0313cb
         x-checker-data:
           type: json
           url: 
@@ -240,8 +240,8 @@ modules:
       - type: file
         dest-filename: discord_utils_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_utils/1/full.distro
-        sha256: d911cc61dbb80b46c33a082cb35f3ce1ee8951c1b4484b75cbd2aeed4ade6a1e
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_utils/1/full.distro
+        sha256: 69a8d1d369cd699ac0233bbed4a2d967cae75b38f18549f0d8939295b645f61f
         x-checker-data:
           type: json
           url: 
@@ -252,8 +252,8 @@ modules:
       - type: file
         dest-filename: discord_voice_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/discord_voice/1/full.distro
-        sha256: 64624a25646da1dce2d4a21c0f1c6a7214d3a24d18f8ded2411774f5694e0583
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_voice/1/full.distro
+        sha256: 234f7bad5245699c61ee1115dbf2f3580a4970b7921523208b57984b153b382a
         x-checker-data:
           type: json
           url: 
@@ -264,8 +264,8 @@ modules:
       - type: file
         dest-filename: discord_zstd_module.tar.br
         url: 
-          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.169/discord_zstd/1/full.distro
-        sha256: 88c6ac24133aa9e19d2ee4ceef68c6a1f9391256635221549a7875620bbd183a
+          https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/discord_zstd/1/full.distro
+        sha256: 8324749176f6e2b9e53f6778303b2ab87fe6683b289ba88515f951706c919227
         x-checker-data:
           type: json
           url: 
