@@ -2,10 +2,13 @@
 <component type="desktop-application">
   <id>com.discordapp.Discord</id>
   <name>Discord</name>
+  <name xml:lang="fa">دیسکورد</name>
   <developer id="com.discord">
     <name>Discord Inc.</name>
+    <name xml:lang="fa">شرکت دیسکورد</name>
   </developer>
   <summary>Talk, play, hang out</summary>
+  <summary xml:lang="fa">صحبت، بازی، دورهمی</summary>
   <summary xml:lang="ru">Общайся, играй, зависай</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary=https://discord.com/terms</project_license>
@@ -42,6 +45,7 @@
     <screenshot type="default">
       <image type="source">https://raw.githubusercontent.com/flathub/com.discordapp.Discord/50940340c71dd975d0eb959174b58f12c97f58d0/screenshot-dark.png</image>
       <caption>Dark Mode Window</caption>
+      <caption xml:lang="fa">پنجرهٔ حالت تیره</caption>
       <caption xml:lang="ru">Окно в тёмной теме</caption>
     </screenshot>
     <screenshot>
