@@ -75,8 +75,11 @@
   </supports>
   <update_contact>support@discordapp.com</update_contact>
   <releases>
-    <release version="1.0.175" date="2026-12-14">
+    <release version="1.0.176" date="2026-12-18">
       <description></description>
+    </release>
+    <release version="1.0.175" date="2026-12-14">
+      <description/>
     </release>
     <release version="1.0.174" date="2026-12-10">
       <description/>
