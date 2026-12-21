@@ -44,7 +44,7 @@
       <li xml:lang="uz">Keçikişlarsiz ovozli va videoaloqa yordamida xuddi bitta xonada ötirgandek his qilasiz. Video orqali salomlaşing, döstlaringizning öyin strimlarini tomoşa qiling yoki ekran ulaşiş orqali birga rasm çizing.</li>
       <li xml:lang="ru">Голос и видео почти без задержек — ощущение, будто вы в одной комнате. Помашите друг другу по видеосвязи, посмотрите, как друзья стримят свои игры, или соберитесь порисовать вместе, включив демонстрацию экрана.</li>
       <li>Available on Linux, macOS, Windows, iOS, Android, and your web browser.</li>
-      <li xml:lang="uz">Linux, macOS, Windows, iOS, Android hamda veb-brauzerda mavjud.</li>
+      <li xml:lang="uz">Linux, macOS, Windows, iOS, Android hamda veb brauzerda mavjud.</li>
       <li xml:lang="ru">Работает на Linux, macOS, Windows, iOS, Android и прямо в браузере.</li>
     </ul>
     <p>Discord is written in Javascript, React, Elixir, and Rust. The desktop application uses the electron framework.</p>
